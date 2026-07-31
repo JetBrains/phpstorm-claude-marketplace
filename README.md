@@ -15,6 +15,9 @@ Foundational PHP project knowledge - setup, structure, standards, and tooling.
 **Upgrade PHP**  
 PHP upgrade assistant - fix deprecations and scan for compatibility issues.
 
+**Symfony Expert**  
+Senior-level Symfony 6/7 reviews - architecture, Doctrine, security, performance, and API Platform - with scores, prioritized findings, and example fixes.
+
 ### Automatic Inspection Feedback
 - Hook triggers after code edit
 - Runs PhpStorm inspections automatically

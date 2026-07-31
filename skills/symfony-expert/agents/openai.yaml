@@ -1,0 +1,14 @@
+interface:
+  display_name: "Symfony Expert"
+  short_description: "Expert Symfony review for architecture, Doctrine, security, performance, and API Platform."
+
+policy:
+  allow_implicit_invocation: true
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "phpstorm"
+      description: "PhpStorm MCP server"
+      transport: "streamable_http"
+      url: "http://127.0.0.1:64342/stream"
